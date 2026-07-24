@@ -1,0 +1,107 @@
+.footer{
+
+margin-top:90px;
+
+background:#070B1A;
+
+padding:60px 20px;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.footer-content{
+
+max-width:900px;
+
+margin:auto;
+
+text-align:center;
+
+}
+
+.footer h2{
+
+font-size:34px;
+
+color:white;
+
+margin-bottom:15px;
+
+}
+
+.footer p{
+
+color:#94A3B8;
+
+font-size:16px;
+
+line-height:1.8;
+
+}
+
+.footer-tech{
+
+margin-top:8px;
+
+color:#60A5FA;
+
+font-weight:600;
+
+}
+
+.footer hr{
+
+margin:35px auto;
+
+width:140px;
+
+border:none;
+
+height:2px;
+
+background:linear-gradient(
+
+90deg,
+
+#E11D48,
+
+#60A5FA
+
+);
+
+}
+
+.footer-copy{
+
+font-size:15px;
+
+}
+
+.footer strong{
+
+color:white;
+
+}
+
+@media(max-width:768px){
+
+.footer{
+
+padding:50px 20px;
+
+}
+
+.footer h2{
+
+font-size:28px;
+
+}
+
+.footer p{
+
+font-size:14px;
+
+}
+
+}
